@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="title desc">
+  <title id="title">Linux en distintos entornos</title>
+  <desc id="desc">Un núcleo Linux conecta ordenadores personales, servidores y una comunidad que crea y comparte programas.</desc>
+  <rect width="900" height="420" rx="26" fill="#f3f6fb"/>
+  <text x="450" y="54" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#18314b">Un sistema, muchos usos</text>
+  <g fill="none" stroke="#8aa0b4" stroke-width="4">
+    <path d="M450 139v48M450 187H205v45M450 187v45M450 187h245v45"/>
+  </g>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <rect x="105" y="92" width="690" height="68" rx="18" fill="#19364e"/>
+    <text x="450" y="136" font-size="24" font-weight="700" fill="#fff">Núcleo Linux</text>
+    <rect x="85" y="232" width="240" height="126" rx="18" fill="#dcecff" stroke="#4c83c3" stroke-width="2"/>
+    <rect x="370" y="232" width="240" height="126" rx="18" fill="#e6f4ea" stroke="#4b9b66" stroke-width="2"/>
+    <rect x="655" y="232" width="160" height="126" rx="18" fill="#fff0d9" stroke="#d58b2a" stroke-width="2"/>
+    <text x="205" y="276" font-size="22" font-weight="700" fill="#173b63">Ordenadores</text>
+    <text x="205" y="309" font-size="16" fill="#294662">Escritorio y aprendizaje</text>
+    <text x="490" y="276" font-size="22" font-weight="700" fill="#205b35">Servidores</text>
+    <text x="490" y="309" font-size="16" fill="#294c36">Servicios y sistemas</text>
+    <text x="735" y="276" font-size="20" font-weight="700" fill="#75470d">Comunidad</text>
+    <text x="735" y="309" font-size="15" fill="#75470d">Código libre</text>
+  </g>
+  <g fill="#8aa0b4"><path d="m442 179 8 10 8-10z"/><path d="m197 222 8 10 8-10z"/><path d="m442 222 8 10 8-10z"/><path d="m687 222 8 10 8-10z"/></g>
+</svg>

@@ -1,0 +1,18 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="title desc">
+  <title id="title">Capas de un sistema Linux</title>
+  <desc id="desc">Esquema de las aplicaciones, herramientas GNU, núcleo Linux y hardware.</desc>
+  <rect width="900" height="420" rx="24" fill="#f4f7fb"/>
+  <text x="450" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#172b4d">Capas de un sistema Linux</text>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <rect x="150" y="80" width="600" height="62" rx="14" fill="#dcecff" stroke="#4c83c3" stroke-width="2"/>
+    <text x="450" y="119" font-size="22" font-weight="700" fill="#173b63">Aplicaciones</text>
+    <rect x="150" y="158" width="600" height="62" rx="14" fill="#e6f4ea" stroke="#4b9b66" stroke-width="2"/>
+    <text x="450" y="197" font-size="22" font-weight="700" fill="#205b35">Herramientas y programas GNU</text>
+    <rect x="150" y="236" width="600" height="62" rx="14" fill="#fff0d9" stroke="#d58b2a" stroke-width="2"/>
+    <text x="450" y="275" font-size="22" font-weight="700" fill="#75470d">Núcleo Linux</text>
+    <rect x="150" y="314" width="600" height="62" rx="14" fill="#e9e4f6" stroke="#8067ac" stroke-width="2"/>
+    <text x="450" y="353" font-size="22" font-weight="700" fill="#44336b">Hardware del equipo</text>
+  </g>
+  <g stroke="#60758b" stroke-width="3" fill="none"><path d="M450 143v12"/><path d="M450 221v12"/><path d="M450 299v12"/></g>
+  <g fill="#60758b"><path d="m444 151 6 8 6-8z"/><path d="m444 229 6 8 6-8z"/><path d="m444 307 6 8 6-8z"/></g>
+</svg>

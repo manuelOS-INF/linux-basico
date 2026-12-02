@@ -1,0 +1,24 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" role="img" aria-labelledby="title desc">
+  <title id="title">Ejemplos de distribuciones Linux</title>
+  <desc id="desc">Una distribución combina el núcleo Linux con herramientas, programas y un sistema de instalación y actualización. Debian y Ubuntu son ejemplos.</desc>
+  <rect width="900" height="430" rx="24" fill="#f4f7fb"/>
+  <text x="450" y="50" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#172b4d">Distribuciones Linux</text>
+  <rect x="270" y="82" width="360" height="72" rx="16" fill="#fff0d9" stroke="#d58b2a" stroke-width="2"/>
+  <text x="450" y="126" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#75470d">Núcleo Linux</text>
+  <path d="M450 154v28M190 182h520M190 182v26M450 182v26M710 182v26" fill="none" stroke="#60758b" stroke-width="3"/>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <rect x="70" y="210" width="240" height="132" rx="16" fill="#e6f4ea" stroke="#4b9b66" stroke-width="2"/>
+    <text x="190" y="248" font-size="22" font-weight="700" fill="#205b35">Programas</text>
+    <text x="190" y="282" font-size="16" fill="#294c36">Aplicaciones y utilidades</text>
+    <text x="190" y="307" font-size="16" fill="#294c36">para distintos usos</text>
+    <rect x="330" y="210" width="240" height="132" rx="16" fill="#dcecff" stroke="#4c83c3" stroke-width="2"/>
+    <text x="450" y="248" font-size="22" font-weight="700" fill="#173b63">Gestión</text>
+    <text x="450" y="282" font-size="16" fill="#294662">Instalación y actualización</text>
+    <text x="450" y="307" font-size="16" fill="#294662">del sistema</text>
+    <rect x="590" y="210" width="240" height="132" rx="16" fill="#e9e4f6" stroke="#8067ac" stroke-width="2"/>
+    <text x="710" y="248" font-size="22" font-weight="700" fill="#44336b">Ejemplos</text>
+    <text x="710" y="282" font-size="16" fill="#44336b">Debian · Ubuntu</text>
+    <text x="710" y="307" font-size="16" fill="#44336b">y otras distribuciones</text>
+  </g>
+  <text x="450" y="390" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#42566b">Cada distribución reúne estos componentes con sus propias decisiones y herramientas.</text>
+</svg>

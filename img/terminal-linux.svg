@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="title desc">
+  <title id="title">Trabajar en la terminal de Linux</title>
+  <desc id="desc">Ventana de terminal con ejemplos de comandos para consultar el directorio, listar archivos y buscar documentos.</desc>
+  <rect width="900" height="420" rx="26" fill="#eef4f7"/>
+  <rect x="100" y="46" width="700" height="328" rx="22" fill="#17212b"/>
+  <path d="M100 68a22 22 0 0 1 22-22h656a22 22 0 0 1 22 22v38H100z" fill="#263746"/>
+  <circle cx="132" cy="78" r="8" fill="#f07878"/><circle cx="160" cy="78" r="8" fill="#f4c15d"/><circle cx="188" cy="78" r="8" fill="#76c893"/>
+  <text x="450" y="84" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#d5e2ea">Terminal · Linux</text>
+  <g font-family="Consolas,monospace" font-size="21">
+    <text x="142" y="153" fill="#82d6a5">usuario@equipo</text><text x="331" y="153" fill="#dce7ed">:~$ pwd</text>
+    <text x="142" y="190" fill="#c5d3dc">/home/usuario</text>
+    <text x="142" y="237" fill="#82d6a5">usuario@equipo</text><text x="331" y="237" fill="#dce7ed">:~$ ls -lh</text>
+    <text x="142" y="274" fill="#b9d7f0">Documentos/   Descargas/   proyectos/</text>
+    <text x="142" y="321" fill="#82d6a5">usuario@equipo</text><text x="331" y="321" fill="#dce7ed">:~$ </text>
+  </g>
+  <rect x="390" y="302" width="12" height="24" rx="2" fill="#82d6a5"/>
+</svg>
