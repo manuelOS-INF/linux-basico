@@ -6,6 +6,9 @@ Apuntes introductorios sobre Linux: desde sus componentes y distribuciones hasta
 
 1. [Introducción a Linux](1.md) — origen, características, componentes y distribuciones.
 2. [Comandos de Linux](2.md) — navegación, gestión de archivos, búsqueda, texto y compresión.
+3. [Práctica de Linux](3.md) — instalación, red, permisos, filtros, Apache y repositorios externos.
+4. [Práctica 2: Rocky Linux](4.md) — diferencias con Ubuntu, instalación de paquetes y repositorios.
+5. [Bibliografía](5.md) — fuentes y documentación de referencia para los apuntes.
 
 ## Linux en la práctica
 
